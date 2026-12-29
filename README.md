@@ -1,16 +1,13 @@
-## Hi there 👋
+# Olá, eu sou o Arthur 👋
 
-<!--
-**ArthurCPV/ArthurCPV** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Desenvolvedor Front-End e Mobile, com interesse em banco de dados.
+Concluí ADS na FIAP em 2026 (aguardando colação de grau).
 
-Here are some ideas to get you started:
+**Tecnologias:** React · React Native · TypeScript · Oracle · SQL
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projetos em destaque
+- [HidroBairro](https://github.com/ArthurCPV/GS2-HidroBairro): alertas de alagamento na Zona Sul de SP
+- [Guia HC](https://github.com/ArthurCPV/Guia-HC_React2): tutorial assistido para idosos
+- [PetCenter](https://github.com/ArthurCPV/PetCenter): rotina e saúde de pets
+
+📫 [LinkedIn](https://www.linkedin.com/in/arthur-cabral2101)
